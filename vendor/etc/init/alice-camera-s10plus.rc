@@ -1,0 +1,4 @@
+# ALice S10+ One UI 8 camera candidate; derived from Vendor-45 Test7 pattern.
+# Bind only the feature XML; leave native Exynos9820 HAL and system files intact.
+on post-fs-data && property:ro.product.vendor.model=SM-G975F && property:ro.product.vendor.device=beyond2 && property:ro.build.version.sdk=36 && property:ro.build.PDA=S731BXXS6AZCH
+    mount none /vendor/etc/alice-camera-feature.xml /system/cameradata/camera-feature.xml bind
