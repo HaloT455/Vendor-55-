@@ -11,3 +11,25 @@ This is a reconstruction of editable vendor files, not Samsung's original native
 - https://github.com/HaloT455/android_kernel_samsung_exynos9820
 
 The binary payload is not yet uploaded; import the recovered TAR using the local importer. Preserve the original backup and its hash. Do not mix S8+ HALs or blindly replace Samsung binaries.
+
+## Import and version control
+Run on Linux with Python 3.11+ and Git:
+```bash
+git clone https://github.com/HaloT455/Vendor-55-.git
+cd Vendor-55-
+python3 tools/vendor_tool.py import /absolute/path/vendor.erofs.win
+git add vendor manifest.json
+git commit -m "Import S10+ vendor baseline"
+git push origin main
+```
+All individual regular files in the recovered input are below 100 MiB. Git records executable flags and symlinks; the manifest owns Android permissions, labels, IDs and timestamps. If the TAR hash differs, stop and compare the original backup rather than bypassing the check.
+Keep the baseline commit for later comparison. Make fixes on a separate work branch.
+
+## Build candidate image
+Requires erofs-utils with mkfs.erofs TAR mode and fsck.erofs extraction support (e.g. 1.8.6). Only after confirming EROFS mount support in the active boot ramdisk/kernel and obtaining actual vendor partition capacity:
+```bash
+python3 tools/vendor_tool.py build --confirm-erofs --partition-bytes ACTUAL_BYTES
+```
+For intentional edits to regular file contents, add --allow-changes. The builder checks paths, extracted file content and symlinks. It passes UID/GID, modes, timestamps and SELinux labels to mkfs via TAR, but does not independently verify on-image metadata. Output is out/vendor.img, unsigned raw EROFS, not certified flashable. Root metadata is assumed. Verify metadata and boot compatibility before flashing.
+
+Original fstab snapshots are under reference/etc (not active overlay). Vendor/system/product/odm are declared ext4; RAMPlus is 2 GiB and four streams. Vendor property ro.product.vendor.device is beyond2, not beyond2lte; do not rewrite it just to match the common device codename.
