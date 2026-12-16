@@ -3440,7 +3440,7 @@
       "selinux": "u:object_r:vendor_configs_file:s0",
       "type": "file",
       "size": 436,
-      "sha256": "b077bf9f97e3cd1b067fa8c815e42d37962a2ceab6ed0731acbc31ad4eb907cd"
+      "sha256": "d842e280ab7bae5f92bc858deb9ac68c8c3a419e51478d6b511dc0fb716964b2"
     },
     {
       "path": "etc/init/android.hardware.audio.service.rc",
