@@ -1,4 +1,4 @@
-name: S10+ vendor audit and candidate build
+name: S10+ vendor audit and EROFS build
 on:
   push:
     paths:
@@ -23,25 +23,54 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-24.04
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          lfs: true
       - name: Verify vendor tree
         run: python3 tools/verify_vendor.py
-      - name: Build unsigned candidate
-        if: github.event_name == 'workflow_dispatch' && inputs.confirm_erofs && inputs.partition_bytes != '0'
+      - name: Build unsigned vendor.img from source
+        id: build
+        if: (github.event_name == 'push' && github.ref == 'refs/heads/work/s10plus-oneui8-hardware') || (github.event_name == 'workflow_dispatch' && inputs.confirm_erofs && inputs.partition_bytes != '0')
         env:
-          PARTITION_BYTES: ${{ inputs.partition_bytes }}
+          PARTITION_BYTES: ${{ github.event_name == 'push' && '1572864000' || inputs.partition_bytes }}
         run: |
+          set -euo pipefail
           sudo apt-get update
-          sudo apt-get install -y liblz4-1 liblzma5 libzstd1 libselinux1
+          sudo apt-get install -y liblz4-1 liblzma5 libzstd1 libselinux1 libdeflate0
           python3 tools/setup_erofs.py
           export PATH="$PWD/.tools/erofs/usr/bin:$PATH"
-          python3 tools/vendor_tool.py build --confirm-erofs --partition-bytes "$PARTITION_BYTES" --output out/ALice_vendor.img
+          python3 tools/vendor_tool.py build --confirm-erofs --partition-bytes "$PARTITION_BYTES" --output out/vendor.img
+          fsck.erofs out/vendor.img
+          (
+            cd out
+            sha256sum vendor.img > SHA256SUMS.txt
+          )
+          {
+            echo "### S10+ EROFS vendor candidate"
+            echo "Source: $GITHUB_SHA"
+            echo "Partition capacity: $PARTITION_BYTES bytes"
+            echo '~~~'
+            cat out/vendor.report.json out/SHA256SUMS.txt
+            echo '~~~'
+            echo "Unsigned image. Metadata and runtime boot not verified."
+          } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
-        if: github.event_name == 'workflow_dispatch' && inputs.confirm_erofs && inputs.partition_bytes != '0'
+        if: steps.build.outcome == 'success'
         with:
-          name: ALice-S10Plus-vendor-candidate
-          path: |
-            out/ALice_vendor.img
-            out/ALice_vendor.report.json
+          name: ALice-S10Plus-vendor-img
+          path: out/vendor.img
+          compression-level: 0
           if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: steps.build.outcome == 'success'
+        with:
+          name: ALice-S10Plus-vendor-verification
+          path: |
+            out/vendor.report.json
+            out/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 14
