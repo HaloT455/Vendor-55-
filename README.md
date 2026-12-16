@@ -10,7 +10,7 @@ This is a reconstruction of editable vendor files, not Samsung's original native
 - https://github.com/TheMuppets/proprietary_vendor_samsung_beyond2lte
 - https://github.com/HaloT455/android_kernel_samsung_exynos9820
 
-The binary payload is not yet uploaded; import the recovered TAR using the local importer. Preserve the original backup and its hash. Do not mix S8+ HALs or blindly replace Samsung binaries.
+The binary payload and manifest were imported in commit df41b639f33b0cc0a4fb05448dc826ba057e1230; baseline/s10plus-20261216 preserves that commit. The import steps below are only for restoring from the original TAR. Preserve the original backup and its hash. Do not mix S8+ HALs or blindly replace Samsung binaries.
 
 ## Import and version control
 Run on Linux with Python 3.11+ and Git:
@@ -33,3 +33,6 @@ python3 tools/vendor_tool.py build --confirm-erofs --partition-bytes ACTUAL_BYTE
 For intentional edits to regular file contents, add --allow-changes. The builder checks paths, extracted file content and symlinks. It passes UID/GID, modes, timestamps and SELinux labels to mkfs via TAR, but does not independently verify on-image metadata. Output is out/vendor.img, unsigned raw EROFS, not certified flashable. Root metadata is assumed. Verify metadata and boot compatibility before flashing.
 
 Original fstab snapshots are under reference/etc (not active overlay). Vendor/system/product/odm are declared ext4; RAMPlus is 2 GiB and four streams. Vendor property ro.product.vendor.device is beyond2, not beyond2lte; do not rewrite it just to match the common device codename.
+
+## CI
+GitHub Actions runs tools/verify_vendor.py on pushes to audit the manifest against the checked-out tree. Manual workflow dispatch can build an unsigned raw EROFS candidate only with the measured partition capacity and confirmed boot mount support. The artifact is not proof of runtime compatibility or original filesystem metadata. The default is audit only. Update manifest hashes deliberately on a separate work branch when changing payloads.
