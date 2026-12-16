@@ -19666,6 +19666,35 @@
       "type": "file",
       "size": 939,
       "sha256": "c54a6cdccf18a5539ac7849b1fc412e48046faec8666a9c5a938c24b48f5bdcb"
+    },
+    {
+      "path": "usr",
+      "mode": 493,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1230735600,
+      "selinux": "u:object_r:vendor_file:s0",
+      "type": "dir"
+    },
+    {
+      "path": "usr/keylayout",
+      "mode": 493,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1230735600,
+      "selinux": "u:object_r:vendor_file:s0",
+      "type": "dir"
+    },
+    {
+      "path": "usr/keylayout/gpio_keys.kl",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1230735600,
+      "selinux": "u:object_r:vendor_file:s0",
+      "type": "file",
+      "size": 136,
+      "sha256": "2026833c364e93115bce4b820f6d03d8193aa6a9556156722339ee383bd67514"
     }
   ]
 }
