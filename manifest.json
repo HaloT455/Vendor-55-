@@ -19682,7 +19682,7 @@
       "uid": 0,
       "gid": 0,
       "mtime": 1230735600,
-      "selinux": "u:object_r:vendor_file:s0",
+      "selinux": "u:object_r:vendor_keylayout_file:s0",
       "type": "dir"
     },
     {
@@ -19691,7 +19691,7 @@
       "uid": 0,
       "gid": 0,
       "mtime": 1230735600,
-      "selinux": "u:object_r:vendor_file:s0",
+      "selinux": "u:object_r:vendor_keylayout_file:s0",
       "type": "file",
       "size": 136,
       "sha256": "2026833c364e93115bce4b820f6d03d8193aa6a9556156722339ee383bd67514"
