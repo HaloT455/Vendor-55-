@@ -1,0 +1,3 @@
+[submodule "upstream/artisan-oneui8"]
+	path = upstream/artisan-oneui8
+	url = https://github.com/ArtisanROM-archive/ArtisanROM_old.git
