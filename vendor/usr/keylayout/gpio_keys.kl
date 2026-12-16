@@ -1,0 +1,5 @@
+# S10+ gpio_keys: preserve power and volume; test assistant mapping.
+key 114 VOLUME_DOWN
+key 115 VOLUME_UP
+key 116 POWER
+key 703 ASSIST
