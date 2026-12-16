@@ -3022,6 +3022,17 @@
       "sha256": "f436680e09c2eef07670b96cadad77503918c1f0cde83e2d4293f1304d565827"
     },
     {
+      "path": "etc/alice-camera-feature.xml",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1230735600,
+      "selinux": "u:object_r:vendor_configs_file:s0",
+      "type": "file",
+      "size": 21617,
+      "sha256": "dac314330b55c31758d9be4a4fbcd7eb95e5d762ada377578717d86334951600"
+    },
+    {
       "path": "etc/audio_board_info.xml",
       "mode": 420,
       "uid": 0,
@@ -3419,6 +3430,17 @@
       "mtime": 1230735600,
       "selinux": "u:object_r:vendor_configs_file:s0",
       "type": "dir"
+    },
+    {
+      "path": "etc/init/alice-camera-s10plus.rc",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1230735600,
+      "selinux": "u:object_r:vendor_configs_file:s0",
+      "type": "file",
+      "size": 436,
+      "sha256": "b077bf9f97e3cd1b067fa8c815e42d37962a2ceab6ed0731acbc31ad4eb907cd"
     },
     {
       "path": "etc/init/android.hardware.audio.service.rc",
@@ -6247,6 +6269,17 @@
       "type": "dir"
     },
     {
+      "path": "etc/vintf/manifest.xml",
+      "mode": 420,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1230735600,
+      "selinux": "u:object_r:vendor_configs_file:s0",
+      "type": "file",
+      "size": 13870,
+      "sha256": "929c115d9774e07fdeea339ffa3fdcfa7aebf2db4282e885633602909a2ae211"
+    },
+    {
       "path": "etc/vintf/manifest/android.hardware.cas@1.2-service-lazy.xml",
       "mode": 420,
       "uid": 0,
@@ -6652,17 +6685,6 @@
       "type": "file",
       "size": 330,
       "sha256": "1f89c3457db94d61a0735dffbe1bf1682ec689a7c448ab4cf0b6bc220838be92"
-    },
-    {
-      "path": "etc/vintf/manifest.xml",
-      "mode": 420,
-      "uid": 0,
-      "gid": 0,
-      "mtime": 1230735600,
-      "selinux": "u:object_r:vendor_configs_file:s0",
-      "type": "file",
-      "size": 13870,
-      "sha256": "929c115d9774e07fdeea339ffa3fdcfa7aebf2db4282e885633602909a2ae211"
     },
     {
       "path": "etc/wifi",
