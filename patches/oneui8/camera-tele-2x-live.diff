@@ -1,0 +1,11 @@
+--- original/camera-feature.xml
++++ candidate/camera-feature.xml
+@@ -112,7 +112,7 @@
+     <local name="SUPPORT_SEAMLESS_ZOOM" value="true"/>
+     <local name="SUPPORT_WIDE_LENS_CORRECTION" value="true"/>
+     <local name="BACK_WIDE_CAMERA_ID" value="50"/>
+-    <local name="BACK_TELE_CAMERA_ZOOM_LEVEL" value="3.0"/>
++    <local name="BACK_TELE_CAMERA_ZOOM_LEVEL" value="2.0"/>
+     <local name="BACK_TELE_CAMERA_ID" value="52"/>
+     <local name="DIGITAL_ZOOM_SHORTCUT_LIST" value="5.0, 10.0"/>
+ 
