@@ -1,0 +1,1783 @@
+{
+  "upstream_repo": "ArtisanROM-archive/ArtisanROM_old",
+  "upstream_ref": "5638a7f66cdf8bc9dd43f087a96f7dfa4f9e6954",
+  "baseline_commit": "df41b639f33b0cc0a4fb05448dc826ba057e1230",
+  "entries": [
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.audio.common-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/android.hardware.audio.common-util.so",
+      "upstream_git_blob": "dbbffeed64c72148f65a88371b66c4efbbaca16d",
+      "baseline_git_blob": "dbbffeed64c72148f65a88371b66c4efbbaca16d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.audio.common@2.0-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/android.hardware.audio.common@2.0-util.so",
+      "upstream_git_blob": "be04355b78a3a70e523e11eff98372b1b92edb84",
+      "baseline_git_blob": "be04355b78a3a70e523e11eff98372b1b92edb84",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.audio.common@6.0-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/android.hardware.audio.common@6.0-util.so",
+      "upstream_git_blob": "8e9786dfb038bde115856b26845b2340dc1bc236",
+      "baseline_git_blob": "8e9786dfb038bde115856b26845b2340dc1bc236",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.audio.common@6.0.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/android.hardware.audio.common@6.0.so",
+      "upstream_git_blob": "85f9e6281f830ee516813edc09c2c712c7e59bb8",
+      "baseline_git_blob": "85f9e6281f830ee516813edc09c2c712c7e59bb8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.audio.effect@6.0-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/android.hardware.audio.effect@6.0-util.so",
+      "upstream_git_blob": "d541b8c6fce1a78ce050b7853ad5cd6370d5e97f",
+      "baseline_git_blob": "d541b8c6fce1a78ce050b7853ad5cd6370d5e97f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.audio.effect@6.0.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/android.hardware.audio.effect@6.0.so",
+      "upstream_git_blob": "9165ad82c5f3588a6bb63af99f38357ecdb010fb",
+      "baseline_git_blob": "9165ad82c5f3588a6bb63af99f38357ecdb010fb",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.audio@6.0-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/android.hardware.audio@6.0-util.so",
+      "upstream_git_blob": "f14b2608d9f7ec2a43efde15814e68d55b40353f",
+      "baseline_git_blob": "f14b2608d9f7ec2a43efde15814e68d55b40353f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.audio@6.0.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/android.hardware.audio@6.0.so",
+      "upstream_git_blob": "33c0fd19f68509b6d17422b1929e2107ffb2275c",
+      "baseline_git_blob": "33c0fd19f68509b6d17422b1929e2107ffb2275c",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/android.hardware.audio.effect@2.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/hw/android.hardware.audio.effect@2.0-impl.so",
+      "upstream_git_blob": "1929d05550cd92c86a3f815a77bc240f0bc49326",
+      "baseline_git_blob": "1929d05550cd92c86a3f815a77bc240f0bc49326",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so",
+      "upstream_git_blob": "7f9086ea7719a80cef38b02783a9a463e024ccc7",
+      "baseline_git_blob": "7f9086ea7719a80cef38b02783a9a463e024ccc7",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/android.hardware.audio@2.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/hw/android.hardware.audio@2.0-impl.so",
+      "upstream_git_blob": "32aed6dd68956eaff12edaeb6d90b2fe93a46ae8",
+      "baseline_git_blob": "32aed6dd68956eaff12edaeb6d90b2fe93a46ae8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/android.hardware.audio@6.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib/hw/android.hardware.audio@6.0-impl.so",
+      "upstream_git_blob": "16e42ac3e9eaea72b30130e8f1e95bb7b229bd76",
+      "baseline_git_blob": "16e42ac3e9eaea72b30130e8f1e95bb7b229bd76",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.audio.common-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/android.hardware.audio.common-util.so",
+      "upstream_git_blob": "d8ab368a0522f5e0b238b2ce505a3a0723eb5ed6",
+      "baseline_git_blob": "d8ab368a0522f5e0b238b2ce505a3a0723eb5ed6",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.audio.common@2.0-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/android.hardware.audio.common@2.0-util.so",
+      "upstream_git_blob": "cb91c6e37afbbbbae799a20155484d11e5b52d0b",
+      "baseline_git_blob": "cb91c6e37afbbbbae799a20155484d11e5b52d0b",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.audio.common@6.0-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/android.hardware.audio.common@6.0-util.so",
+      "upstream_git_blob": "638d2489dacba82405bf3bfdbb4470dfd2c558cc",
+      "baseline_git_blob": "638d2489dacba82405bf3bfdbb4470dfd2c558cc",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.audio.common@6.0.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/android.hardware.audio.common@6.0.so",
+      "upstream_git_blob": "573288e2820937c9d37c169057f47f4ced3cdd8d",
+      "baseline_git_blob": "573288e2820937c9d37c169057f47f4ced3cdd8d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.audio.effect@6.0-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/android.hardware.audio.effect@6.0-util.so",
+      "upstream_git_blob": "240859f1ed72432a18222a06b14ef98dbcefe05f",
+      "baseline_git_blob": "240859f1ed72432a18222a06b14ef98dbcefe05f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.audio.effect@6.0.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/android.hardware.audio.effect@6.0.so",
+      "upstream_git_blob": "79b85e24030c89814f2856a9d7e378945f7683a2",
+      "baseline_git_blob": "79b85e24030c89814f2856a9d7e378945f7683a2",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.audio@6.0-util.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/android.hardware.audio@6.0-util.so",
+      "upstream_git_blob": "815d21304bbb319601cddb43a5d8755e07b84cfe",
+      "baseline_git_blob": "815d21304bbb319601cddb43a5d8755e07b84cfe",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.audio@6.0.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/android.hardware.audio@6.0.so",
+      "upstream_git_blob": "defdca5b86a4336a36c71eceac8c811c40d9ab92",
+      "baseline_git_blob": "defdca5b86a4336a36c71eceac8c811c40d9ab92",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/android.hardware.audio.effect@2.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/hw/android.hardware.audio.effect@2.0-impl.so",
+      "upstream_git_blob": "500a624fec5d04570e018d732850117b442541f6",
+      "baseline_git_blob": "500a624fec5d04570e018d732850117b442541f6",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so",
+      "upstream_git_blob": "c4067bd15d469e4d878415ff006de142fb17b118",
+      "baseline_git_blob": "c4067bd15d469e4d878415ff006de142fb17b118",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/android.hardware.audio@2.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/hw/android.hardware.audio@2.0-impl.so",
+      "upstream_git_blob": "9a69043015e774bc860df368a03d7f66221db28c",
+      "baseline_git_blob": "9a69043015e774bc860df368a03d7f66221db28c",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/android.hardware.audio@6.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/audio/vendor/lib64/hw/android.hardware.audio@6.0-impl.so",
+      "upstream_git_blob": "572296e418e5634a9938de5a43e2113b7e3b75f1",
+      "baseline_git_blob": "572296e418e5634a9938de5a43e2113b7e3b75f1",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/hw/android.hardware.audio.service",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/hw/android.hardware.audio.service",
+      "upstream_git_blob": "55ef2647e1624aaf943b123a2b868d6ea29244d8",
+      "baseline_git_blob": "55ef2647e1624aaf943b123a2b868d6ea29244d8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/hw/android.hardware.graphics.allocator@2.0-service",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/hw/android.hardware.graphics.allocator@2.0-service",
+      "upstream_git_blob": "a7cc1fde041075140c55e5fdd71aa54c3ec2f19b",
+      "baseline_git_blob": "a7cc1fde041075140c55e5fdd71aa54c3ec2f19b",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/hw/android.hardware.graphics.composer@2.2-service",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/hw/android.hardware.graphics.composer@2.2-service",
+      "upstream_git_blob": "384926cfbe0608acca6c6d2a741b30babdaa62c5",
+      "baseline_git_blob": "384926cfbe0608acca6c6d2a741b30babdaa62c5",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/hw/rild",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/hw/rild",
+      "upstream_git_blob": "e26c803313fa19adec93b8149b4dbdbcc0743133",
+      "baseline_git_blob": "e26c803313fa19adec93b8149b4dbdbcc0743133",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/hw/vendor.samsung.hardware.snap-service",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/hw/vendor.samsung.hardware.snap-service",
+      "upstream_git_blob": "373de13481270691de35b0d9f4601389373ff3c0",
+      "baseline_git_blob": "373de13481270691de35b0d9f4601389373ff3c0",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/hw/vendor.samsung.hardware.sysinput@1.3-service",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/hw/vendor.samsung.hardware.sysinput@1.3-service",
+      "upstream_git_blob": "1a27d8243555aef983e2cbc30be21bf66e74a688",
+      "baseline_git_blob": "1a27d8243555aef983e2cbc30be21bf66e74a688",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/hw/vendor.samsung.hardware.vibrator-service",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/hw/vendor.samsung.hardware.vibrator-service",
+      "upstream_git_blob": "aa6db55fc2a06ee47e845ef2c30fee3573f21e9f",
+      "baseline_git_blob": "aa6db55fc2a06ee47e845ef2c30fee3573f21e9f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/hw/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/hw/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service",
+      "upstream_git_blob": "d98bb1549f004bad8ac9b09133139aec6ab6a8d4",
+      "baseline_git_blob": "d98bb1549f004bad8ac9b09133139aec6ab6a8d4",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/hw/wpa_supplicant",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/hw/wpa_supplicant",
+      "upstream_git_blob": "ebfc80aecf5158cb48eb7af42b333867e3facd27",
+      "baseline_git_blob": "ebfc80aecf5158cb48eb7af42b333867e3facd27",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/bin/snap_utility_64",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/bin/snap_utility_64",
+      "upstream_git_blob": "ee7eb06418ad23316384e7aa0b5250bd384c7c2d",
+      "baseline_git_blob": "ee7eb06418ad23316384e7aa0b5250bd384c7c2d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/audio_effects_spatializer.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/audio_effects_spatializer.xml",
+      "upstream_git_blob": "9a92f875299f7857493b34bad3dfeb520fe42847",
+      "baseline_git_blob": "d8b04a40b9ac39ddc545d138a785b983d591dde1",
+      "status": "different"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/audio_policy_configuration_base.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/audio_policy_configuration_base.xml",
+      "upstream_git_blob": "4e6a61d7403be629bcc2f1d7bb4bdf00168c1250",
+      "baseline_git_blob": "4e6a61d7403be629bcc2f1d7bb4bdf00168c1250",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/bluetooth_audio_policy_configuration.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/bluetooth_audio_policy_configuration.xml",
+      "upstream_git_blob": "ce78eb00319d2f68587b8b52887111ea648c5900",
+      "baseline_git_blob": "ce78eb00319d2f68587b8b52887111ea648c5900",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/fstab.exynos9820",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/fstab.exynos9820",
+      "upstream_git_blob": "5a364f1d47163c4e7ae10872935476c6f5b4b85d",
+      "baseline_git_blob": "5a364f1d47163c4e7ae10872935476c6f5b4b85d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/init/android.hardware.wifi.supplicant-service.rc",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/init/android.hardware.wifi.supplicant-service.rc",
+      "upstream_git_blob": "0f36c9e1d2bac3177f9b1c1b601409343c4ed788",
+      "baseline_git_blob": "0f36c9e1d2bac3177f9b1c1b601409343c4ed788",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/init/init.vendor.rilchip.rc",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/init/init.vendor.rilchip.rc",
+      "upstream_git_blob": "a1e957edd54c43937e57e6aacac6212dacd41763",
+      "baseline_git_blob": "a1e957edd54c43937e57e6aacac6212dacd41763",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/init/init.vendor.rilcommon.rc",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/init/init.vendor.rilcommon.rc",
+      "upstream_git_blob": "b20286a0c4aafa6835b82b6afc1890036e6a249d",
+      "baseline_git_blob": "b20286a0c4aafa6835b82b6afc1890036e6a249d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/init/vendor.samsung.hardware.snap-lazy.rc",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/init/vendor.samsung.hardware.snap-lazy.rc",
+      "upstream_git_blob": "c0389f0405cf54154d64c6dbb449881e68aae9e1",
+      "baseline_git_blob": "c0389f0405cf54154d64c6dbb449881e68aae9e1",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/init/vendor.samsung.hardware.sysinput@1.3-service.rc",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/init/vendor.samsung.hardware.sysinput@1.3-service.rc",
+      "upstream_git_blob": "7687f267986c48fe563a205f6fbd2d889b0aec49",
+      "baseline_git_blob": "7687f267986c48fe563a205f6fbd2d889b0aec49",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/init/vendor.samsung.hardware.vibrator-default.rc",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/init/vendor.samsung.hardware.vibrator-default.rc",
+      "upstream_git_blob": "8553283fd163cc5a4d3de82f4ce6f1e11b60754b",
+      "baseline_git_blob": "8553283fd163cc5a4d3de82f4ce6f1e11b60754b",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/mtu-conf.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/mtu-conf.xml",
+      "upstream_git_blob": "b54340d5facb767d4c9ef726b3a9a3fa91c0ff69",
+      "baseline_git_blob": "b54340d5facb767d4c9ef726b3a9a3fa91c0ff69",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/playback_record_audio_policy_configuration.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/playback_record_audio_policy_configuration.xml",
+      "upstream_git_blob": "1f81ad7c0ab7ecdabe48e61db1c040f5a74c7d41",
+      "baseline_git_blob": "1f81ad7c0ab7ecdabe48e61db1c040f5a74c7d41",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/vintf/manifest.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/vintf/manifest.xml",
+      "upstream_git_blob": "22a1963f1952e6c21a0891db5098551e11e36996",
+      "baseline_git_blob": "22a1963f1952e6c21a0891db5098551e11e36996",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml",
+      "upstream_git_blob": "772096c12ae4b7296182b231f0f70ad9200ba456",
+      "baseline_git_blob": "772096c12ae4b7296182b231f0f70ad9200ba456",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/vintf/manifest/vendor.samsung.hardware.radio.exclude.slsi.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/vintf/manifest/vendor.samsung.hardware.radio.exclude.slsi.xml",
+      "upstream_git_blob": "1d78efe5a07aa0077fae35aab5cc9f13ab48837d",
+      "baseline_git_blob": "1d78efe5a07aa0077fae35aab5cc9f13ab48837d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_2_31.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_2_31.xml",
+      "upstream_git_blob": "6b557fb1c36eb886d6e3d758a08897b72d0ea543",
+      "baseline_git_blob": "6b557fb1c36eb886d6e3d758a08897b72d0ea543",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/vintf/manifest/vendor.samsung.hardware.sehradio_manifest_2_31.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/vintf/manifest/vendor.samsung.hardware.sehradio_manifest_2_31.xml",
+      "upstream_git_blob": "fbdb1f743e1f37c527acba87e1d9a06a2f6e5d50",
+      "baseline_git_blob": "fbdb1f743e1f37c527acba87e1d9a06a2f6e5d50",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/vintf/manifest/vendor.samsung.hardware.snap-default.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/vintf/manifest/vendor.samsung.hardware.snap-default.xml",
+      "upstream_git_blob": "650413a668019199cac123c6ac45079e26eb33d7",
+      "baseline_git_blob": "650413a668019199cac123c6ac45079e26eb33d7",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/vintf/manifest/vendor.samsung.hardware.vibrator-default.xml",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/vintf/manifest/vendor.samsung.hardware.vibrator-default.xml",
+      "upstream_git_blob": "4db8f8c511c77de290b1595f9fe7b9ce70314668",
+      "baseline_git_blob": "4db8f8c511c77de290b1595f9fe7b9ce70314668",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/etc/wifi/wpa_supplicant_overlay.conf",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/etc/wifi/wpa_supplicant_overlay.conf",
+      "upstream_git_blob": "6ef5b1fd4a921327e7517cc2496a7ff760bc11f8",
+      "baseline_git_blob": "6ef5b1fd4a921327e7517cc2496a7ff760bc11f8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/firmware/a2dpcom.bin",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/firmware/a2dpcom.bin",
+      "upstream_git_blob": "37a92b292d6a2b1c1658e2af3a9e589f36a80cda",
+      "baseline_git_blob": "37a92b292d6a2b1c1658e2af3a9e589f36a80cda",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.common-V2-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/android.hardware.common-V2-ndk.so",
+      "upstream_git_blob": "e75726bc036d0f7ebfd0c62044f21d9e8522fa8c",
+      "baseline_git_blob": "e75726bc036d0f7ebfd0c62044f21d9e8522fa8c",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.graphics.allocator-V1-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/android.hardware.graphics.allocator-V1-ndk.so",
+      "upstream_git_blob": "fe9b88a8de85b5c6d3345b3b57f162d238a015c0",
+      "baseline_git_blob": "fe9b88a8de85b5c6d3345b3b57f162d238a015c0",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/android.hardware.graphics.common-V3-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/android.hardware.graphics.common-V3-ndk.so",
+      "upstream_git_blob": "b8f782a753f9766a73e1c871328f99fb4e851b03",
+      "baseline_git_blob": "b8f782a753f9766a73e1c871328f99fb4e851b03",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/arm.graphics-V1-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/arm.graphics-V1-ndk.so",
+      "upstream_git_blob": "4009cc98957edf63dae1c9be3d3d83eb5f666ee4",
+      "baseline_git_blob": "4009cc98957edf63dae1c9be3d3d83eb5f666ee4",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/android.hardware.graphics.allocator@2.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/android.hardware.graphics.allocator@2.0-impl.so",
+      "upstream_git_blob": "efa8e310831bc018e281fe2edd4bff287aa93282",
+      "baseline_git_blob": "efa8e310831bc018e281fe2edd4bff287aa93282",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so",
+      "upstream_git_blob": "169c596ab72c9c21d9d846402d5a4ea58438c1cc",
+      "baseline_git_blob": "169c596ab72c9c21d9d846402d5a4ea58438c1cc",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/android.hardware.renderscript@1.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/android.hardware.renderscript@1.0-impl.so",
+      "upstream_git_blob": "6db4f508649a8952030b0eeee2f3e0509b966749",
+      "baseline_git_blob": "6db4f508649a8952030b0eeee2f3e0509b966749",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/audio.a2dpsink.default.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/audio.a2dpsink.default.so",
+      "upstream_git_blob": "876e58a48e95ffaf32241f413431a4ed0dcb6188",
+      "baseline_git_blob": "876e58a48e95ffaf32241f413431a4ed0dcb6188",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/audio.bluetooth.default.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/audio.bluetooth.default.so",
+      "upstream_git_blob": "e3f65128bd589d6af0346feb5f6547617ed2a3b1",
+      "baseline_git_blob": "e3f65128bd589d6af0346feb5f6547617ed2a3b1",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/gralloc.default.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/gralloc.default.so",
+      "upstream_git_blob": "de09f3cecac326b0624ba07f2f7965b4fd1f827e",
+      "baseline_git_blob": "de09f3cecac326b0624ba07f2f7965b4fd1f827e",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/gralloc.exynos9820.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/gralloc.exynos9820.so",
+      "upstream_git_blob": "c03acb5387a2693bdc191008103239de080860fb",
+      "baseline_git_blob": "c03acb5387a2693bdc191008103239de080860fb",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/hwcomposer.exynos9820.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/hwcomposer.exynos9820.so",
+      "upstream_git_blob": "3de144f773fa203325be54759712dec840311700",
+      "baseline_git_blob": "3de144f773fa203325be54759712dec840311700",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/vendor.samsung.hardware.bluetooth.a2dp@1.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/vendor.samsung.hardware.bluetooth.a2dp@1.0-impl.so",
+      "upstream_git_blob": "8af9575244ac1230d6edbe720d0e6cb072622e41",
+      "baseline_git_blob": "8af9575244ac1230d6edbe720d0e6cb072622e41",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/vendor.samsung.hardware.bluetooth.a2dpsink@1.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/vendor.samsung.hardware.bluetooth.a2dpsink@1.0-impl.so",
+      "upstream_git_blob": "7c5bd1bf4f291ee99f8ec657cd39ea21849248c4",
+      "baseline_git_blob": "7c5bd1bf4f291ee99f8ec657cd39ea21849248c4",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/vendor.samsung.hardware.bluetooth.audio@2.1-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/vendor.samsung.hardware.bluetooth.audio@2.1-impl.so",
+      "upstream_git_blob": "4bcf749e4ebdeb9fceb8ab332472da9b74a12596",
+      "baseline_git_blob": "4bcf749e4ebdeb9fceb8ab332472da9b74a12596",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/vendor.samsung_slsi.hardware.ExynosA2DPOffload@3.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/vendor.samsung_slsi.hardware.ExynosA2DPOffload@3.0-impl.so",
+      "upstream_git_blob": "f46294746d3842b0c469cf6317a5c382314ff7c6",
+      "baseline_git_blob": "f46294746d3842b0c469cf6317a5c382314ff7c6",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/hw/vulkan.mali.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/hw/vulkan.mali.so",
+      "upstream_git_blob": "e85679841e26161a66b0ee53be0949f023eb4e3d",
+      "baseline_git_blob": "e85679841e26161a66b0ee53be0949f023eb4e3d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libExynosHWCService.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libExynosHWCService.so",
+      "upstream_git_blob": "ab5b8361a6aa4a9e4c548626817428ba388b9f0d",
+      "baseline_git_blob": "ab5b8361a6aa4a9e4c548626817428ba388b9f0d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libaboxpcmdump.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libaboxpcmdump.so",
+      "upstream_git_blob": "137c198ee9d5ad5c808d864f8142db8512a68318",
+      "baseline_git_blob": "137c198ee9d5ad5c808d864f8142db8512a68318",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libacryl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libacryl.so",
+      "upstream_git_blob": "58408d3944c1cd3e1c39f36880c90b85235180e2",
+      "baseline_git_blob": "58408d3944c1cd3e1c39f36880c90b85235180e2",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libaudioparamupdate.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libaudioparamupdate.so",
+      "upstream_git_blob": "49aebc5ffee9584d4ac7112a35044a30a149dcc7",
+      "baseline_git_blob": "49aebc5ffee9584d4ac7112a35044a30a149dcc7",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libaudioproxy2.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libaudioproxy2.so",
+      "upstream_git_blob": "6210b40cfc9bf42f5f4d370043c87c26e02d24b0",
+      "baseline_git_blob": "6210b40cfc9bf42f5f4d370043c87c26e02d24b0",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libbluetooth_a2dpsink_session.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libbluetooth_a2dpsink_session.so",
+      "upstream_git_blob": "60b471fff33296ab0e25bd562a0eee2f3a13a5ef",
+      "baseline_git_blob": "60b471fff33296ab0e25bd562a0eee2f3a13a5ef",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libdatamod.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libdatamod.so",
+      "upstream_git_blob": "b32012339617de8145968793894aea7fc7211cbe",
+      "baseline_git_blob": "b32012339617de8145968793894aea7fc7211cbe",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libdrmresource-v33.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libdrmresource-v33.so",
+      "upstream_git_blob": "5c2b1348fe5bb06b713b4370f1256d416d92e184",
+      "baseline_git_blob": "5c2b1348fe5bb06b713b4370f1256d416d92e184",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libexynosdisplay.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libexynosdisplay.so",
+      "upstream_git_blob": "f51bcff84dc5e506db14745f7bd4b0496dd3d38f",
+      "baseline_git_blob": "f51bcff84dc5e506db14745f7bd4b0496dd3d38f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libexynosutils.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libexynosutils.so",
+      "upstream_git_blob": "b37fb3b4a776491a199ae17dd8931d473b6de73e",
+      "baseline_git_blob": "b37fb3b4a776491a199ae17dd8931d473b6de73e",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libexynosv4l2.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libexynosv4l2.so",
+      "upstream_git_blob": "de83edd07edc554e4a5fe0cde5dedc8aa316ba80",
+      "baseline_git_blob": "de83edd07edc554e4a5fe0cde5dedc8aa316ba80",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libfmq-v33.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libfmq-v33.so",
+      "upstream_git_blob": "df8d13fbd6db3370cce933254b3aacea789fe430",
+      "baseline_git_blob": "df8d13fbd6db3370cce933254b3aacea789fe430",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libgui_vendor.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libgui_vendor.so",
+      "upstream_git_blob": "ea6ef56e5926bfa08e853e6e1c619df34be459a3",
+      "baseline_git_blob": "ea6ef56e5926bfa08e853e6e1c619df34be459a3",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libion_exynos.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libion_exynos.so",
+      "upstream_git_blob": "3778ba32886be1db40e06d3bb00f9ccf32de4bcf",
+      "baseline_git_blob": "3778ba32886be1db40e06d3bb00f9ccf32de4bcf",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/liblastaboxmsg.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/liblastaboxmsg.so",
+      "upstream_git_blob": "e3398824e46b03fdf549a92e73c1e1fe19672eef",
+      "baseline_git_blob": "e3398824e46b03fdf549a92e73c1e1fe19672eef",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libsec_semRil.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libsec_semRil.so",
+      "upstream_git_blob": "d4c8c7a5d8ff855cea79dbbe4729b773dffc7213",
+      "baseline_git_blob": "d4c8c7a5d8ff855cea79dbbe4729b773dffc7213",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libsecnativefeature.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libsecnativefeature.so",
+      "upstream_git_blob": "677eb3c4496d5590654cb19e1e7d710937dab227",
+      "baseline_git_blob": "677eb3c4496d5590654cb19e1e7d710937dab227",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libsecril-client.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libsecril-client.so",
+      "upstream_git_blob": "fea04bef6eb8741c9da27cec0c0d7e23840e02ac",
+      "baseline_git_blob": "fea04bef6eb8741c9da27cec0c0d7e23840e02ac",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libsehbluetooth_audio_session.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libsehbluetooth_audio_session.so",
+      "upstream_git_blob": "febe3125e714bfc3f7f918f3c0b905ec57a4b071",
+      "baseline_git_blob": "febe3125e714bfc3f7f918f3c0b905ec57a4b071",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libsemnativecarrierfeature.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libsemnativecarrierfeature.so",
+      "upstream_git_blob": "6272abdf46130ecec3f849497a15536b6438e2ed",
+      "baseline_git_blob": "6272abdf46130ecec3f849497a15536b6438e2ed",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/libspatializerparamstorage.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/libspatializerparamstorage.so",
+      "upstream_git_blob": "e10801c8743a77d47946603ad07a16f06f7de6b6",
+      "baseline_git_blob": "e10801c8743a77d47946603ad07a16f06f7de6b6",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/vendor.samsung.hardware.bluetooth.a2dp@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/vendor.samsung.hardware.bluetooth.a2dp@1.0.so",
+      "upstream_git_blob": "8693231cff302afbfdbbc864d1a9ecdb1b910813",
+      "baseline_git_blob": "8693231cff302afbfdbbc864d1a9ecdb1b910813",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/vendor.samsung.hardware.bluetooth.a2dpsink@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/vendor.samsung.hardware.bluetooth.a2dpsink@1.0.so",
+      "upstream_git_blob": "4b240a149f50b63ba7124d7cc13d4e2c20c4db3f",
+      "baseline_git_blob": "4b240a149f50b63ba7124d7cc13d4e2c20c4db3f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/vendor.samsung.hardware.bluetooth.audio@2.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/vendor.samsung.hardware.bluetooth.audio@2.0.so",
+      "upstream_git_blob": "d6f20226d6dda7a0c162b86e15488588f2f8f260",
+      "baseline_git_blob": "d6f20226d6dda7a0c162b86e15488588f2f8f260",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/vendor.samsung.hardware.bluetooth.audio@2.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/vendor.samsung.hardware.bluetooth.audio@2.1.so",
+      "upstream_git_blob": "fbe6462762635cd5ecaf08bf69ff8d1e8a3a13bb",
+      "baseline_git_blob": "fbe6462762635cd5ecaf08bf69ff8d1e8a3a13bb",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/vendor.samsung_slsi.hardware.ExynosA2DPOffload@3.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/vendor.samsung_slsi.hardware.ExynosA2DPOffload@3.0.so",
+      "upstream_git_blob": "b895961622e5d3c12905b6ffd771734aa08fef44",
+      "baseline_git_blob": "b895961622e5d3c12905b6ffd771734aa08fef44",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/vintf-codecsolution-V2-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/vintf-codecsolution-V2-ndk.so",
+      "upstream_git_blob": "12d4b2cb3c1869473cb6a73908c2216af14302e7",
+      "baseline_git_blob": "12d4b2cb3c1869473cb6a73908c2216af14302e7",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/vndk/libaudioroute.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/vndk/libaudioroute.so",
+      "upstream_git_blob": "2ae11c05ae639716dc61f07b1108d2c02b0f2088",
+      "baseline_git_blob": "2ae11c05ae639716dc61f07b1108d2c02b0f2088",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib/vndk/libtinyalsa.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib/vndk/libtinyalsa.so",
+      "upstream_git_blob": "1a00d3cb9bf2c0ea02f3ed14399818fd1ca5371d",
+      "baseline_git_blob": "1a00d3cb9bf2c0ea02f3ed14399818fd1ca5371d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.common-V2-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.common-V2-ndk.so",
+      "upstream_git_blob": "8e53b668af8eb40f0cab4c331ae3af68366c06d8",
+      "baseline_git_blob": "8e53b668af8eb40f0cab4c331ae3af68366c06d8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.graphics.allocator-V1-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.graphics.allocator-V1-ndk.so",
+      "upstream_git_blob": "524d55eb253df5164aba83b6e7a23cf565c50e53",
+      "baseline_git_blob": "524d55eb253df5164aba83b6e7a23cf565c50e53",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.graphics.common-V3-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.graphics.common-V3-ndk.so",
+      "upstream_git_blob": "6e6f840b097c1e54ef84d0a5d9035a18563e65dc",
+      "baseline_git_blob": "6e6f840b097c1e54ef84d0a5d9035a18563e65dc",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.graphics.composer@2.1-resources.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.graphics.composer@2.1-resources.so",
+      "upstream_git_blob": "f8b2ff5a4aa167247ef393fe3c42839ef3760d99",
+      "baseline_git_blob": "f8b2ff5a4aa167247ef393fe3c42839ef3760d99",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.graphics.composer@2.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.graphics.composer@2.1.so",
+      "upstream_git_blob": "d1bf82d12142a013828d5fff3da24e886a96f486",
+      "baseline_git_blob": "d1bf82d12142a013828d5fff3da24e886a96f486",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.graphics.composer@2.2-resources.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.graphics.composer@2.2-resources.so",
+      "upstream_git_blob": "469e6c8aa34c1a009fb30fc5aa9c742d9d763639",
+      "baseline_git_blob": "469e6c8aa34c1a009fb30fc5aa9c742d9d763639",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.graphics.composer@2.2.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.graphics.composer@2.2.so",
+      "upstream_git_blob": "8548c3831ea98274961ce36db29fb639250268a1",
+      "baseline_git_blob": "8548c3831ea98274961ce36db29fb639250268a1",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio.config@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio.config@1.0.so",
+      "upstream_git_blob": "dbb963888c6cab21894e9043dae0baa14926fd1d",
+      "baseline_git_blob": "dbb963888c6cab21894e9043dae0baa14926fd1d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio.config@1.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio.config@1.1.so",
+      "upstream_git_blob": "ab271bc3e8d2a2561ccde0167a4313f78fc6071a",
+      "baseline_git_blob": "ab271bc3e8d2a2561ccde0167a4313f78fc6071a",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio.config@1.2.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio.config@1.2.so",
+      "upstream_git_blob": "d32b2745466efb77edde470f4707229495ba946f",
+      "baseline_git_blob": "d32b2745466efb77edde470f4707229495ba946f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio.config@1.3.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio.config@1.3.so",
+      "upstream_git_blob": "44efa46702273458e15c2c2d2755c22f3d3cf333",
+      "baseline_git_blob": "44efa46702273458e15c2c2d2755c22f3d3cf333",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio.deprecated@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio.deprecated@1.0.so",
+      "upstream_git_blob": "3d7c685c1b9f96bddd34d99b941a8bc4756bc7f8",
+      "baseline_git_blob": "3d7c685c1b9f96bddd34d99b941a8bc4756bc7f8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio@1.0.so",
+      "upstream_git_blob": "8f7eaff039f5dd44506ea1b48887a4f68c835307",
+      "baseline_git_blob": "8f7eaff039f5dd44506ea1b48887a4f68c835307",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio@1.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio@1.1.so",
+      "upstream_git_blob": "388d0ba16764badc1f115232d6dc046c11d507e3",
+      "baseline_git_blob": "388d0ba16764badc1f115232d6dc046c11d507e3",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio@1.2.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio@1.2.so",
+      "upstream_git_blob": "49d18877efa962c3d98ce3e143f9a6d06b3ad79f",
+      "baseline_git_blob": "49d18877efa962c3d98ce3e143f9a6d06b3ad79f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio@1.3.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio@1.3.so",
+      "upstream_git_blob": "816d973c6690b5f55559495c20a7acc0e4e6a55a",
+      "baseline_git_blob": "816d973c6690b5f55559495c20a7acc0e4e6a55a",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio@1.4.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio@1.4.so",
+      "upstream_git_blob": "657240e915b3f2d4ca48bf20ee6ecc87572cfd12",
+      "baseline_git_blob": "657240e915b3f2d4ca48bf20ee6ecc87572cfd12",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio@1.5.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio@1.5.so",
+      "upstream_git_blob": "79fede42856bd085613a6ab7fec23d386f12eda3",
+      "baseline_git_blob": "79fede42856bd085613a6ab7fec23d386f12eda3",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.radio@1.6.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.radio@1.6.so",
+      "upstream_git_blob": "ac8f851650b5af8030ad87c0008aea4496a5d988",
+      "baseline_git_blob": "ac8f851650b5af8030ad87c0008aea4496a5d988",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.wifi.supplicant@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.wifi.supplicant@1.0.so",
+      "upstream_git_blob": "d79b985637bf54e329427f27966ab62b5d980c05",
+      "baseline_git_blob": "d79b985637bf54e329427f27966ab62b5d980c05",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.wifi.supplicant@1.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.wifi.supplicant@1.1.so",
+      "upstream_git_blob": "d192634adb4850134fa4a5f31bcc11e39fe22628",
+      "baseline_git_blob": "d192634adb4850134fa4a5f31bcc11e39fe22628",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.wifi.supplicant@1.2.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.wifi.supplicant@1.2.so",
+      "upstream_git_blob": "bfcf61bd5adccbb889a96b5f5cbfc2bc55214d07",
+      "baseline_git_blob": "bfcf61bd5adccbb889a96b5f5cbfc2bc55214d07",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.wifi.supplicant@1.3.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.wifi.supplicant@1.3.so",
+      "upstream_git_blob": "03b5ab08b0efafdfe472d2f26df95c4a2701ea28",
+      "baseline_git_blob": "03b5ab08b0efafdfe472d2f26df95c4a2701ea28",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/android.hardware.wifi.supplicant@1.4.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/android.hardware.wifi.supplicant@1.4.so",
+      "upstream_git_blob": "c06d53bef13266cb69202e3961fa6a9c8dc6e6f4",
+      "baseline_git_blob": "c06d53bef13266cb69202e3961fa6a9c8dc6e6f4",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/arm.graphics-V1-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/arm.graphics-V1-ndk.so",
+      "upstream_git_blob": "799282f03c7dd782e8cd194abfa0c3a3a8a036c8",
+      "baseline_git_blob": "799282f03c7dd782e8cd194abfa0c3a3a8a036c8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/android.hardware.graphics.allocator@2.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/android.hardware.graphics.allocator@2.0-impl.so",
+      "upstream_git_blob": "ba46995a80fb777c6f83d22e021e41c3f935b8a5",
+      "baseline_git_blob": "ba46995a80fb777c6f83d22e021e41c3f935b8a5",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so",
+      "upstream_git_blob": "6ae99c80e24f51a1edb775ee05ea8564bf9c7f7f",
+      "baseline_git_blob": "6ae99c80e24f51a1edb775ee05ea8564bf9c7f7f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/android.hardware.renderscript@1.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/android.hardware.renderscript@1.0-impl.so",
+      "upstream_git_blob": "686b410330eafcfd52ae11bd0af31423faeed86e",
+      "baseline_git_blob": "686b410330eafcfd52ae11bd0af31423faeed86e",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/audio.a2dpsink.default.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/audio.a2dpsink.default.so",
+      "upstream_git_blob": "9f336fb593879d2ba0e328d8a004470c67d76f21",
+      "baseline_git_blob": "9f336fb593879d2ba0e328d8a004470c67d76f21",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/audio.bluetooth.default.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/audio.bluetooth.default.so",
+      "upstream_git_blob": "3bc23ddda5307acec9e6eaf17a0adec96cfabca8",
+      "baseline_git_blob": "3bc23ddda5307acec9e6eaf17a0adec96cfabca8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/gralloc.default.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/gralloc.default.so",
+      "upstream_git_blob": "3d25293d269d62859888d6caebdf703ff4f50402",
+      "baseline_git_blob": "3d25293d269d62859888d6caebdf703ff4f50402",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/gralloc.exynos9820.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/gralloc.exynos9820.so",
+      "upstream_git_blob": "8e7df7844006ca6df760380853538d11e6609343",
+      "baseline_git_blob": "8e7df7844006ca6df760380853538d11e6609343",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/hwcomposer.exynos9820.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/hwcomposer.exynos9820.so",
+      "upstream_git_blob": "9272aa5a32f29ec79c14d5e79ad9d3f9a0d4c894",
+      "baseline_git_blob": "9272aa5a32f29ec79c14d5e79ad9d3f9a0d4c894",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/vendor.samsung.hardware.bluetooth.a2dp@1.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/vendor.samsung.hardware.bluetooth.a2dp@1.0-impl.so",
+      "upstream_git_blob": "ec9c8ca4f2e1bd54836ac778ef6884d567db60f5",
+      "baseline_git_blob": "ec9c8ca4f2e1bd54836ac778ef6884d567db60f5",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/vendor.samsung.hardware.bluetooth.a2dpsink@1.0-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/vendor.samsung.hardware.bluetooth.a2dpsink@1.0-impl.so",
+      "upstream_git_blob": "e5f83e1c4190ffe5dbee7cdf6e94239ced0fd8de",
+      "baseline_git_blob": "e5f83e1c4190ffe5dbee7cdf6e94239ced0fd8de",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/vendor.samsung.hardware.bluetooth.audio@2.1-impl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/vendor.samsung.hardware.bluetooth.audio@2.1-impl.so",
+      "upstream_git_blob": "1c85dfc543bda16b0625faeed9ddcebc93a3404e",
+      "baseline_git_blob": "1c85dfc543bda16b0625faeed9ddcebc93a3404e",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/hw/vulkan.mali.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/hw/vulkan.mali.so",
+      "upstream_git_blob": "3938cac28201d167fb32d5481dd4ac1fe805fdc8",
+      "baseline_git_blob": "3938cac28201d167fb32d5481dd4ac1fe805fdc8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libExynosHWCService.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libExynosHWCService.so",
+      "upstream_git_blob": "c0512c938be9f879b6735aa23502b0f4845fc8c5",
+      "baseline_git_blob": "c0512c938be9f879b6735aa23502b0f4845fc8c5",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libSemDataProps.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libSemDataProps.so",
+      "upstream_git_blob": "7b87a36da8aeae8aa4f73151e78dd04c0ec8a0ec",
+      "baseline_git_blob": "7b87a36da8aeae8aa4f73151e78dd04c0ec8a0ec",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libSemTelephonyProps.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libSemTelephonyProps.so",
+      "upstream_git_blob": "52a4c2a5f8cafce5a59704c5132f9557eb247bb6",
+      "baseline_git_blob": "52a4c2a5f8cafce5a59704c5132f9557eb247bb6",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libacryl.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libacryl.so",
+      "upstream_git_blob": "8775a20887957454dcf3e4b354a7e1a7d237033a",
+      "baseline_git_blob": "8775a20887957454dcf3e4b354a7e1a7d237033a",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libbluetooth_a2dpsink_session.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libbluetooth_a2dpsink_session.so",
+      "upstream_git_blob": "4526da95b5d37df879b4538256aaea38f7e4a7c8",
+      "baseline_git_blob": "4526da95b5d37df879b4538256aaea38f7e4a7c8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libdrmresource-v33.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libdrmresource-v33.so",
+      "upstream_git_blob": "736a16fb40d857489413a08274ee33a8ad381aa9",
+      "baseline_git_blob": "736a16fb40d857489413a08274ee33a8ad381aa9",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libengmode15.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libengmode15.so",
+      "upstream_git_blob": "d98179ae657eebabae9afb097d458e6b8bd5e8e5",
+      "baseline_git_blob": "d98179ae657eebabae9afb097d458e6b8bd5e8e5",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libengmode_client.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libengmode_client.so",
+      "upstream_git_blob": "37f8dc9bf12b9fe5096f3f6c6654e7959f307a01",
+      "baseline_git_blob": "37f8dc9bf12b9fe5096f3f6c6654e7959f307a01",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libengmode_server.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libengmode_server.so",
+      "upstream_git_blob": "df554a0540d587ac2ae809742ea46ac5368daaff",
+      "baseline_git_blob": "df554a0540d587ac2ae809742ea46ac5368daaff",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libengmode_tlc.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libengmode_tlc.so",
+      "upstream_git_blob": "07090fc8229e305a4e08b307b7d20211ea2563a3",
+      "baseline_git_blob": "07090fc8229e305a4e08b307b7d20211ea2563a3",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libexynosdisplay.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libexynosdisplay.so",
+      "upstream_git_blob": "33200f57c5e09ea26c1d21ff89b8c974b2863ead",
+      "baseline_git_blob": "33200f57c5e09ea26c1d21ff89b8c974b2863ead",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libexynosutils.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libexynosutils.so",
+      "upstream_git_blob": "aad89214924bb1a7be80b03bff62f7cff8391723",
+      "baseline_git_blob": "aad89214924bb1a7be80b03bff62f7cff8391723",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libexynosv4l2.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libexynosv4l2.so",
+      "upstream_git_blob": "c0747c2dc832df0407fb7eb15eefa473fa2bcecd",
+      "baseline_git_blob": "c0747c2dc832df0407fb7eb15eefa473fa2bcecd",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libfmq-v33.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libfmq-v33.so",
+      "upstream_git_blob": "ca7134826ac422e68a49eef2230e7f2ea6e15355",
+      "baseline_git_blob": "ca7134826ac422e68a49eef2230e7f2ea6e15355",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libhdr10p_meta_plugin_default.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libhdr10p_meta_plugin_default.so",
+      "upstream_git_blob": "6bd064e0088eb5d719a7550e97cfae907f8d95e5",
+      "baseline_git_blob": "6bd064e0088eb5d719a7550e97cfae907f8d95e5",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libhdr_plugin_exynos9820.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libhdr_plugin_exynos9820.so",
+      "upstream_git_blob": "43763ff63f177b5fc47e345916fbee0d570f8073",
+      "baseline_git_blob": "43763ff63f177b5fc47e345916fbee0d570f8073",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libhwc2on1adapter.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libhwc2on1adapter.so",
+      "upstream_git_blob": "94f13689c2cffc78b198c414e6695ce71f4bf22b",
+      "baseline_git_blob": "94f13689c2cffc78b198c414e6695ce71f4bf22b",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libhwc2onfbadapter.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libhwc2onfbadapter.so",
+      "upstream_git_blob": "1e98ba10f85a25f2a243160dc3158c0bf9156767",
+      "baseline_git_blob": "1e98ba10f85a25f2a243160dc3158c0bf9156767",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libion_exynos.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libion_exynos.so",
+      "upstream_git_blob": "2f8559ddfdddc0032edf640a6ff60248e264f125",
+      "baseline_git_blob": "2f8559ddfdddc0032edf640a6ff60248e264f125",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libril_sem.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libril_sem.so",
+      "upstream_git_blob": "9c9c070dcc2b776f8683c145c549bde6d0d10273",
+      "baseline_git_blob": "9c9c070dcc2b776f8683c145c549bde6d0d10273",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/librilutils.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/librilutils.so",
+      "upstream_git_blob": "c40e07003da4c3150a24152416caf876fc81791d",
+      "baseline_git_blob": "c40e07003da4c3150a24152416caf876fc81791d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsec-ril.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsec-ril.so",
+      "upstream_git_blob": "0be301e71e04b578902d56a9b9f60fe012b0326f",
+      "baseline_git_blob": "0be301e71e04b578902d56a9b9f60fe012b0326f",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsec_semRil.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsec_semRil.so",
+      "upstream_git_blob": "87ca2555eaafa5bc28cfceb0e05d8e52869ba815",
+      "baseline_git_blob": "87ca2555eaafa5bc28cfceb0e05d8e52869ba815",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsecnativefeature.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsecnativefeature.so",
+      "upstream_git_blob": "dc320a247b626db711c6a16468d4d856cb4f52cd",
+      "baseline_git_blob": "dc320a247b626db711c6a16468d4d856cb4f52cd",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsecril-client.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsecril-client.so",
+      "upstream_git_blob": "c7b8b9d61f2e26b506bc24daa65b34b4b1dedc04",
+      "baseline_git_blob": "c7b8b9d61f2e26b506bc24daa65b34b4b1dedc04",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsehbluetooth_audio_session.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsehbluetooth_audio_session.so",
+      "upstream_git_blob": "0d36ae1b089ae476e624d61c0af81d0212c7f48a",
+      "baseline_git_blob": "0d36ae1b089ae476e624d61c0af81d0212c7f48a",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsemnativecarrierfeature.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsemnativecarrierfeature.so",
+      "upstream_git_blob": "713593135ea70bca78c899df890d2229ff49f28a",
+      "baseline_git_blob": "713593135ea70bca78c899df890d2229ff49f28a",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsnap_compute.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsnap_compute.so",
+      "upstream_git_blob": "bd9534ef4fd89db28d113543ac4f289312ce649d",
+      "baseline_git_blob": "bd9534ef4fd89db28d113543ac4f289312ce649d",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsnap_compute_wrapper.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsnap_compute_wrapper.so",
+      "upstream_git_blob": "f9698fea93d900713633526fc027791db518827b",
+      "baseline_git_blob": "f9698fea93d900713633526fc027791db518827b",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsnap_vndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsnap_vndk.so",
+      "upstream_git_blob": "1409180eabe09b9501743948f95116ce47cbdfc9",
+      "baseline_git_blob": "1409180eabe09b9501743948f95116ce47cbdfc9",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsnaplite_native.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsnaplite_native.so",
+      "upstream_git_blob": "f987952686850e5bd2baf4a40f954619fba753b0",
+      "baseline_git_blob": "f987952686850e5bd2baf4a40f954619fba753b0",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libsnaplite_wrapper.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libsnaplite_wrapper.so",
+      "upstream_git_blob": "706632a4ec790aee61df32bf1e7c7923bf5a63ea",
+      "baseline_git_blob": "706632a4ec790aee61df32bf1e7c7923bf5a63ea",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/libspatializerparamstorage.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/libspatializerparamstorage.so",
+      "upstream_git_blob": "6df8183cf5a9a98fe670e6822994b733a7d3717b",
+      "baseline_git_blob": "6df8183cf5a9a98fe670e6822994b733a7d3717b",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.bluetooth.a2dp@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.bluetooth.a2dp@1.0.so",
+      "upstream_git_blob": "e251550f26f40a631546684c36578df353c74a94",
+      "baseline_git_blob": "e251550f26f40a631546684c36578df353c74a94",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.bluetooth.a2dpsink@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.bluetooth.a2dpsink@1.0.so",
+      "upstream_git_blob": "cf3e8a7a85fbdea63756907edb34101199661fb7",
+      "baseline_git_blob": "cf3e8a7a85fbdea63756907edb34101199661fb7",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.bluetooth.audio@2.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.bluetooth.audio@2.0.so",
+      "upstream_git_blob": "07a97abc53e9d76a0dae2c9c9f4df77e70f519a3",
+      "baseline_git_blob": "07a97abc53e9d76a0dae2c9c9f4df77e70f519a3",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.bluetooth.audio@2.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.bluetooth.audio@2.1.so",
+      "upstream_git_blob": "60474bff10ca22f80d2e136ddecb6ae61ade892e",
+      "baseline_git_blob": "60474bff10ca22f80d2e136ddecb6ae61ade892e",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.hyper-V2-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.hyper-V2-ndk.so",
+      "upstream_git_blob": "66439cd16108decd4d1dabab10b94480cf3dcdb5",
+      "baseline_git_blob": "66439cd16108decd4d1dabab10b94480cf3dcdb5",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.radio.bridge@2.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.radio.bridge@2.0.so",
+      "upstream_git_blob": "76a66fcc0453f512581aaa986cceb36156b66df5",
+      "baseline_git_blob": "76a66fcc0453f512581aaa986cceb36156b66df5",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.radio.bridge@2.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.radio.bridge@2.1.so",
+      "upstream_git_blob": "9ec9089aef08d5a6415340dae35e31a3ac881cc8",
+      "baseline_git_blob": "9ec9089aef08d5a6415340dae35e31a3ac881cc8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.radio.channel@2.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.radio.channel@2.0.so",
+      "upstream_git_blob": "7123f594bc5b7c856abb128daf039751a948c3cf",
+      "baseline_git_blob": "7123f594bc5b7c856abb128daf039751a948c3cf",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.radio@2.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.radio@2.0.so",
+      "upstream_git_blob": "0356e5b81636246e70ba2e1c1fbf17bd82b2e3f7",
+      "baseline_git_blob": "0356e5b81636246e70ba2e1c1fbf17bd82b2e3f7",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.radio@2.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.radio@2.1.so",
+      "upstream_git_blob": "5355058359d52dbc98fb7b94878df11ae14aa118",
+      "baseline_git_blob": "5355058359d52dbc98fb7b94878df11ae14aa118",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.radio@2.2.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.radio@2.2.so",
+      "upstream_git_blob": "21735328380ba73099ac483f893938aced2fdb78",
+      "baseline_git_blob": "21735328380ba73099ac483f893938aced2fdb78",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.snap-V1-ndk.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.snap-V1-ndk.so",
+      "upstream_git_blob": "4e3efcf97d76696f5cf06c0fbaf64f98802dfdf8",
+      "baseline_git_blob": "4e3efcf97d76696f5cf06c0fbaf64f98802dfdf8",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.sysinput@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.sysinput@1.0.so",
+      "upstream_git_blob": "cdc19badc69b3d3c027764917af845ad0b513d4c",
+      "baseline_git_blob": "cdc19badc69b3d3c027764917af845ad0b513d4c",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.sysinput@1.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.sysinput@1.1.so",
+      "upstream_git_blob": "e1657ed512a15c244decc27ece11f27182c0a8a5",
+      "baseline_git_blob": "e1657ed512a15c244decc27ece11f27182c0a8a5",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.sysinput@1.2.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.sysinput@1.2.so",
+      "upstream_git_blob": "293c9bbb38c1cf78b5b76cbea3d0e27fe1c5bb47",
+      "baseline_git_blob": "293c9bbb38c1cf78b5b76cbea3d0e27fe1c5bb47",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.sysinput@1.3.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.sysinput@1.3.so",
+      "upstream_git_blob": "1758b4a2c8f97446d310fb01572fd7ad6a832766",
+      "baseline_git_blob": "1758b4a2c8f97446d310fb01572fd7ad6a832766",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.vibrator-V5-ndk_platform.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.vibrator-V5-ndk_platform.so",
+      "upstream_git_blob": "5547a64e6da19b3158b5376f1c74204f12e95cde",
+      "baseline_git_blob": "5547a64e6da19b3158b5376f1c74204f12e95cde",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.wifi.supplicant@3.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.wifi.supplicant@3.0.so",
+      "upstream_git_blob": "281cad97fed5012c532d7cd1ceb0fab420803d9e",
+      "baseline_git_blob": "281cad97fed5012c532d7cd1ceb0fab420803d9e",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung.hardware.wifi.supplicant@3.1.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung.hardware.wifi.supplicant@3.1.so",
+      "upstream_git_blob": "a89e646ddd9cd1ef95fd2118b5ccb1603c4296a3",
+      "baseline_git_blob": "a89e646ddd9cd1ef95fd2118b5ccb1603c4296a3",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung_slsi.hardware.ExynosA2DPOffload@3.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung_slsi.hardware.ExynosA2DPOffload@3.0.so",
+      "upstream_git_blob": "c0db04736478f100bef6ab47a4b6f49d11974dbb",
+      "baseline_git_blob": "c0db04736478f100bef6ab47a4b6f49d11974dbb",
+      "status": "same"
+    },
+    {
+      "group": "platform",
+      "path": "vendor/lib64/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0.so",
+      "upstream_path": "platform/exynos9820/patches/vendor/vendor/lib64/vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0.so",
+      "upstream_git_blob": "9ed430b8498dfbaff430311f62e1b3f0930dad74",
+      "baseline_git_blob": "9ed430b8498dfbaff430311f62e1b3f0930dad74",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/VslMesDetector/MesDetectorBlur.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/VslMesDetector/MesDetectorBlur.tflite",
+      "upstream_git_blob": "79a832bf0d3cd4e0f122bd074e9aecaa41cac475",
+      "baseline_git_blob": "79a832bf0d3cd4e0f122bd074e9aecaa41cac475",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/VslMesDetector/MesDetectorLowlight.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/VslMesDetector/MesDetectorLowlight.tflite",
+      "upstream_git_blob": "94a9800de78e2177e36a6897eeb3d1900c4648c9",
+      "baseline_git_blob": "94a9800de78e2177e36a6897eeb3d1900c4648c9",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/VslMesDetector/MesDetectorNoise.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/VslMesDetector/MesDetectorNoise.tflite",
+      "upstream_git_blob": "2f02156c965e328adfb487256d1cd8f888b2996e",
+      "baseline_git_blob": "2f02156c965e328adfb487256d1cd8f888b2996e",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/VslMesDetector/moire_detection.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/VslMesDetector/moire_detection.tflite",
+      "upstream_git_blob": "4d8a4fe888f0e332f2b965f43f6dba218f23ff0d",
+      "baseline_git_blob": "4d8a4fe888f0e332f2b965f43f6dba218f23ff0d",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/SRIBMQA_aiBLURESTIMATE_V100_FP32.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/SRIBMQA_aiBLURESTIMATE_V100_FP32.tflite",
+      "upstream_git_blob": "85227d38202cdca53622c69df04a54766c43e063",
+      "baseline_git_blob": "85227d38202cdca53622c69df04a54766c43e063",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/SRIBMQA_aiNOISEDETECT_V100_FP32.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/SRIBMQA_aiNOISEDETECT_V100_FP32.tflite",
+      "upstream_git_blob": "2802f0513537f7f82c166ff808bf40760cf824f2",
+      "baseline_git_blob": "2802f0513537f7f82c166ff808bf40760cf824f2",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/SRIBMidas_aiCLARITY2.0_2X_V200_FP32.caffemodel",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/SRIBMidas_aiCLARITY2.0_2X_V200_FP32.caffemodel",
+      "upstream_git_blob": "2cca52144fdc854fab32fa39a952ab582e672278",
+      "baseline_git_blob": "2cca52144fdc854fab32fa39a952ab582e672278",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/SRIBMidas_aiDEBLUR_V140_FP32.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/SRIBMidas_aiDEBLUR_V140_FP32.tflite",
+      "upstream_git_blob": "94cd810d5cced1dce990500955392ad50b0e2c31",
+      "baseline_git_blob": "94cd810d5cced1dce990500955392ad50b0e2c31",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/SRIBMidas_aiMOIREREMOVE_Coarse_V900_FP32.caffemodel",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/SRIBMidas_aiMOIREREMOVE_Coarse_V900_FP32.caffemodel",
+      "upstream_git_blob": "9280b389d15cd816fe50e5d2cef56b8c01bfe86e",
+      "baseline_git_blob": "9280b389d15cd816fe50e5d2cef56b8c01bfe86e",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/SRIBMidas_aiMOIREREMOVE_Fine_V900_FP32.caffemodel",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/SRIBMidas_aiMOIREREMOVE_Fine_V900_FP32.caffemodel",
+      "upstream_git_blob": "011457dc6677645bf0ea3347cd2685558827bd4a",
+      "baseline_git_blob": "011457dc6677645bf0ea3347cd2685558827bd4a",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/SRIBMidas_aiUPSCALER_2X_LITE_V100_INT8.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/SRIBMidas_aiUPSCALER_2X_LITE_V100_INT8.tflite",
+      "upstream_git_blob": "1bbbea0db02236b18b500eb84cb66cf050069a6b",
+      "baseline_git_blob": "1bbbea0db02236b18b500eb84cb66cf050069a6b",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/SRIBMidas_aiUPSCALER_3X_LITE_V100_INT8.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/SRIBMidas_aiUPSCALER_3X_LITE_V100_INT8.tflite",
+      "upstream_git_blob": "3ce51e11ab424a6651d634e8e5c471b4eaae2e57",
+      "baseline_git_blob": "3ce51e11ab424a6651d634e8e5c471b4eaae2e57",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/SRIBMidas_aiUPSCALER_4X_LITE_V100_INT8.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/SRIBMidas_aiUPSCALER_4X_LITE_V100_INT8.tflite",
+      "upstream_git_blob": "46fb57c31ed1385f61ec776834c65bfffbcedf80",
+      "baseline_git_blob": "46fb57c31ed1385f61ec776834c65bfffbcedf80",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/deflare/srcb_flare_enhancement.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/deflare/srcb_flare_enhancement.tflite",
+      "upstream_git_blob": "50841747985bd737b07b35e06e33be016f803e61",
+      "baseline_git_blob": "50841747985bd737b07b35e06e33be016f803e61",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/deflare/srcb_flare_estimate.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/deflare/srcb_flare_estimate.tflite",
+      "upstream_git_blob": "fdb60ab6066058bfca4b027e36a0550689d5f1dd",
+      "baseline_git_blob": "fdb60ab6066058bfca4b027e36a0550689d5f1dd",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/midas/midas_config.json",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/midas/midas_config.json",
+      "upstream_git_blob": "51d10c98605cb1a9dc73191127baa72fb4caadbe",
+      "baseline_git_blob": "c806c02fc1d457b42c3951a66ff7acecd8a48c13",
+      "status": "different"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/singletake/ClarityScorer/ClarityScorer.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/singletake/ClarityScorer/ClarityScorer.tflite",
+      "upstream_git_blob": "cd81951987f91c03f43397722430e1906b327d5b",
+      "baseline_git_blob": "cd81951987f91c03f43397722430e1906b327d5b",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/singletake/SmartCrop/SmartCrop.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/singletake/SmartCrop/SmartCrop.tflite",
+      "upstream_git_blob": "6130e020b3eb59c36ca9d22fad63667a9d6acb77",
+      "baseline_git_blob": "6130e020b3eb59c36ca9d22fad63667a9d6acb77",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/singletake/blur_detection/BlurDetectionModel_20210527.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/singletake/blur_detection/BlurDetectionModel_20210527.tflite",
+      "upstream_git_blob": "cd7c49695392fe58bec1b3591fd1371629cec31a",
+      "baseline_git_blob": "cd7c49695392fe58bec1b3591fd1371629cec31a",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/singletake/dynamic_viewing/DynamicViewingModelHumanDetection.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/singletake/dynamic_viewing/DynamicViewingModelHumanDetection.tflite",
+      "upstream_git_blob": "a21258fe259f4550a065b3617c8377d029a73752",
+      "baseline_git_blob": "a21258fe259f4550a065b3617c8377d029a73752",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/singletake/dynamic_viewing/FaceEngine_model/FERDetModel.dat",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/singletake/dynamic_viewing/FaceEngine_model/FERDetModel.dat",
+      "upstream_git_blob": "fed71088a94a29da64ba1ad6986d77e21234daba",
+      "baseline_git_blob": "fed71088a94a29da64ba1ad6986d77e21234daba",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/singletake/dynamic_viewing/FaceEngine_model/FERTrackModel.dat",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/singletake/dynamic_viewing/FaceEngine_model/FERTrackModel.dat",
+      "upstream_git_blob": "28f47c1807dcbfc1e72f47b230f535c73dd65dc9",
+      "baseline_git_blob": "28f47c1807dcbfc1e72f47b230f535c73dd65dc9",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/singletake/dynamic_viewing/action172_t0_quantized.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/singletake/dynamic_viewing/action172_t0_quantized.tflite",
+      "upstream_git_blob": "87a23208d74710f699db1df7fe5687279f46b92a",
+      "baseline_git_blob": "87a23208d74710f699db1df7fe5687279f46b92a",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/singletake/dynamic_viewing/movinet_t0.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/singletake/dynamic_viewing/movinet_t0.tflite",
+      "upstream_git_blob": "182db5bfe61ced6525058e3904f68a7c3292e266",
+      "baseline_git_blob": "182db5bfe61ced6525058e3904f68a7c3292e266",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/etc/singletake/dynamic_viewing/score_model_multi.tflite",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/etc/singletake/dynamic_viewing/score_model_multi.tflite",
+      "upstream_git_blob": "1fc26baa9a4341679803f035719ee625af8fa6fd",
+      "baseline_git_blob": "1fc26baa9a4341679803f035719ee625af8fa6fd",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/saiv/swisp_1.0/db/SWISPNet-timestamp",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/saiv/swisp_1.0/db/SWISPNet-timestamp",
+      "upstream_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "baseline_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/saiv/swisp_1.0/db/denoise_model_832x1072x4_0818.pb",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/saiv/swisp_1.0/db/denoise_model_832x1072x4_0818.pb",
+      "upstream_git_blob": "5468cfa67dd0ff159b42c8da55a7558f06cae09a",
+      "baseline_git_blob": "5468cfa67dd0ff159b42c8da55a7558f06cae09a",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/saiv/swisp_1.0/db/denoise_model_e1275_832X1072X4_v9_1_SD_v1_full.pb",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/saiv/swisp_1.0/db/denoise_model_e1275_832X1072X4_v9_1_SD_v1_full.pb",
+      "upstream_git_blob": "6822b6747a338cc526f4a76e0f49d93d555e08f5",
+      "baseline_git_blob": "6822b6747a338cc526f4a76e0f49d93d555e08f5",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/saiv/swisp_1.0/db/denoise_model_e734_832x1072x4_PRECONV.pb",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/saiv/swisp_1.0/db/denoise_model_e734_832x1072x4_PRECONV.pb",
+      "upstream_git_blob": "c2bc9407d2eef4bab31a32cd4ecd7ed3effd2da9",
+      "baseline_git_blob": "c2bc9407d2eef4bab31a32cd4ecd7ed3effd2da9",
+      "status": "same"
+    },
+    {
+      "group": "camera-models",
+      "path": "vendor/saiv/swisp_1.0/db/denoise_model_e765_832x1072x4_PRECONV.pb",
+      "upstream_path": "prebuilts/samsung/r9sxxx/vendor/saiv/swisp_1.0/db/denoise_model_e765_832x1072x4_PRECONV.pb",
+      "upstream_git_blob": "f3b9c5ef27d024fa5d234d0a5fa19457d6b6e473",
+      "baseline_git_blob": "f3b9c5ef27d024fa5d234d0a5fa19457d6b6e473",
+      "status": "same"
+    }
+  ]
+}
