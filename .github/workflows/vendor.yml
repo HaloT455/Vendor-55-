@@ -1,0 +1,47 @@
+name: S10+ vendor audit and candidate build
+on:
+  push:
+    paths:
+      - 'vendor/**'
+      - 'manifest.json'
+      - 'tools/**'
+      - '.github/workflows/vendor.yml'
+  workflow_dispatch:
+    inputs:
+      partition_bytes:
+        description: 'Actual vendor partition capacity in bytes (0 = audit only)'
+        required: true
+        default: '0'
+        type: string
+      confirm_erofs:
+        description: 'Active boot fstab and kernel confirmed to support EROFS'
+        required: true
+        default: false
+        type: boolean
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify vendor tree
+        run: python3 tools/verify_vendor.py
+      - name: Build unsigned candidate
+        if: github.event_name == 'workflow_dispatch' && inputs.confirm_erofs && inputs.partition_bytes != '0'
+        env:
+          PARTITION_BYTES: ${{ inputs.partition_bytes }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y liblz4-1 liblzma5 libzstd1 libselinux1
+          python3 tools/setup_erofs.py
+          export PATH="$PWD/.tools/erofs/usr/bin:$PATH"
+          python3 tools/vendor_tool.py build --confirm-erofs --partition-bytes "$PARTITION_BYTES" --output out/ALice_vendor.img
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.confirm_erofs && inputs.partition_bytes != '0'
+        with:
+          name: ALice-S10Plus-vendor-candidate
+          path: |
+            out/ALice_vendor.img
+            out/ALice_vendor.report.json
+          if-no-files-found: error
